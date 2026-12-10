@@ -107,7 +107,7 @@ Restart the server (`Ctrl+C`, then `npm start`) after editing `.env`.
 * Maps use OpenStreetMap tiles, so the map background needs internet. Everything else is local.
 * Browser location (GPS button) works on `localhost` and HTTPS. On a phone over plain HTTP, use the map tap instead.
 * The hotspot predictor is a transparent statistical model. With enough history, replace it with a trained model.
-* All dates are stored in UTC (`DATETIME(3)`), the frontend receives the same ISO strings as before.
+* All dates are stored in UTC (`DATETIME(3)`), the frontend receives the same ISO strings as  before.
 
 ## Project layout
 
