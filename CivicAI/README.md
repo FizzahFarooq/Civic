@@ -9,7 +9,7 @@ Data is stored in a **local MySQL database server** (`civicai` database). Photos
 
 1. Install **Node.js** (current LTS, 20 or newer) from https://nodejs.org . Check with `node -v`.
 2. Install **MySQL Server 8.x** (or MariaDB) and make sure it is running. See "Set up MySQL" below.
-3. In this folder:
+3. In this folder :
 
        npm install
        copy .env.example .env          (Windows)   |   cp .env.example .env   (Mac/Linux)
